@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\MK_StatusCheck.props" />
+</Project>
